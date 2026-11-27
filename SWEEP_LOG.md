@@ -106,3 +106,12 @@
 
 ## 2026-11-17 22:19 UTC: 1 new photos, 2 placements
 - `pFNDpJIQG9w` A red flocked reindeer head with golden antlers faces left in three-qu: Home & Still Life, Shot on Kodak Gold 200 (ISO 200: Gold vs Fujicolor is a guess)
+
+## 2026-11-27 21:36 UTC: 7 new photos, 18 placements
+- `2YI0ZfswjmE` Across a seaside amusement arcade, the eye meets brightly lit coin pus: After Dark, Home & Still Life, Shot on Kodak Vision3 250D
+- `E9W1kMBi-lo` Through a misted carriage window, a waiter holds a bottle over a laid : Café Culture, Shot on Kodak Ultramax 400
+- `QtemupJTqYM` A tilted view of a lit arcade panel where a painted cartoon adventurer: Signs & Lettering, After Dark, Shot on Kodak Vision3 250D
+- `EgdTxhHPFxE` The centre of the frame is a round coin machine with a striped red and: After Dark, Home & Still Life, Shot on Kodak Vision3 250D
+- `MjMRDWTvhJk` A tight, top-down view of a heap of wrapped lollipops, their white sti: Abstract & Texture, Shot on Kodak Vision3 250D
+- `MjMS_Wp6CLg` Red and white paper tickets, each folded into a small triangular roll : Abstract & Texture, Shot on Kodak Vision3 250D
+- `VqaceRVxwCU` A row of basketball-style arcade machines recedes along a dark red wal: After Dark, Home & Still Life, Shot on Kodak Vision3 250D
