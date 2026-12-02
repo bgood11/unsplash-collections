@@ -115,3 +115,42 @@
 - `MjMRDWTvhJk` A tight, top-down view of a heap of wrapped lollipops, their white sti: Abstract & Texture, Shot on Kodak Vision3 250D
 - `MjMS_Wp6CLg` Red and white paper tickets, each folded into a small triangular roll : Abstract & Texture, Shot on Kodak Vision3 250D
 - `VqaceRVxwCU` A row of basketball-style arcade machines recedes along a dark red wal: After Dark, Home & Still Life, Shot on Kodak Vision3 250D
+
+## 2026-12-02 03:31 UTC: 37 new photos, 81 placements
+- `j7a-yt0j1uE` A wide analogue 35mm film photograph of an open woodland clearing, its: Countryside & Landscapes, Shot on Kodak Vision3 250D
+- `IRLdFORHrhE` A close view of a tree trunk with rows of small bracket fungi growing : Abstract & Texture, Black & White Film
+- `FU57HcCqX68` A cluster of small mushrooms pushes up through a bed of fallen leaves : Abstract & Texture, Black & White Film
+- `cSfojBAUhuY` A line of cream and maroon carriages recedes along a platform, with a : On Wheels, Abstract & Texture, Shot on Kodak Ultramax 400
+- `JtJrTQ5wXWU` A row of gold-trimmed glass cabinets runs away from the lower left, wi: Home & Still Life, Shot on Kodak Vision3 250D
+- `ZQyh14qNaMk` A black dial telephone hangs on a varnished timber wall with its braid: Home & Still Life, Shot on Kodak Ultramax 400
+- `ldrUwxVVt3I` Spiky rubber balls in green, pink, red and blue crowd the frame, with : Abstract & Texture, Shot on Kodak Vision3 250D
+- `D1DSLpsEsD0` The V-shaped fork of a bare, weathered tree stands in close view, its : Abstract & Texture, Black & White Film
+- `oATyom8Okl0` The sky burns deep orange and red above a low hedgerow, with a bare ta: Countryside & Landscapes, Shot on Kodak Vision3 250D
+- `owRgCFbM9p4` A blue metal chair with a dark padded seat stands in the corner of a s: Café Culture, Home & Still Life, Shot on Kodak Vision3 250D
+- `8pWUMsI7Hi0` Looking through a carriage window, patterned seat fabric, a polished w: On Wheels, Facades & Architecture, Shot on Kodak Ultramax 400
+- `K-If_ahtW5U` In this analogue 35mm film frame, a path of golden fallen leaves runs : Countryside & Landscapes, Shot on Kodak Vision3 250D
+- `Yprlloe2yHw` This analogue 35mm film photograph looks up a birch trunk from close r: Abstract & Texture, Shot on Kodak Vision3 250D
+- `2XvWre5S42Y` Tiny pale fungal spikes rise from the cracks of a dark, weathered log,: Abstract & Texture, Black & White Film
+- `3kK6l0BSSfo` Several seated people fill the lower right of this black and white ana: Abstract & Texture, Black & White Film
+- `TeaLPOb-5Nc` Two bracket fungi jut out from the side of a rough, crusty trunk, with: Abstract & Texture, Black & White Film
+- `YJuxMMyQ-uE` Motion blur turns the front of a crowd into streaks of motion in this : Festival Season, Black & White Film
+- `bRGJbTG811Y` A painted green door with two panes of pebbled glass and a brass knob : Facades & Architecture, Shot on Kodak Ultramax 400
+- `71VVCJMiXP4` A child stands close to a coin pusher machine in a seaside-style amuse: Home & Still Life, Shot on Kodak Vision3 250D
+- `ErJO9bTfBLI` A pair of tall leafless trees rises from a dense dark hedge, their fin: Countryside & Landscapes, Shot on Kodak Vision3 250D
+- `ktprQ6vGehY` A close, tilted view of a dark metal door handle and a smaller latch o: Facades & Architecture, Shot on Kodak Ultramax 400
+- `xUJEOF-1ENs` An upright stump with a flat, angled top stands in a blurred woodland,: Gardens & Flowers, Black & White Film
+- `Byf_niZScKU` One pale mushroom with a flat cap and a slender stem stands upright am: Gardens & Flowers, Black & White Film
+- `Be0NRmbXNHs` Old suitcases and trunks stack in tiers on a station platform trolley,: Home & Still Life, Shot on Kodak Ultramax 400
+- `TQqk2PUp99w` Looking through gaps between glossy machines, this analogue 35mm film : After Dark, Home & Still Life, Shot on Kodak Vision3 250D
+- `zSuJZq_XwRI` Several yellow and pink rubber ducks sit on a white fluffy surface, ea: Home & Still Life, Shot on Kodak Vision3 250D
+- `ioC8O4kbSFM` A large bench seat in patterned fabric and a wooden-backed chair sit i: On Wheels, Shot on Kodak Ultramax 400
+- `YIlfqMoostU` A slanted view into a glass-fronted prize machine packed with soft toy: Abstract & Texture, Shot on Kodak Vision3 250D
+- `m8dLxCklk6Q` A bare, gnarled stick hangs at a slant from a single length of rope ti: Countryside & Landscapes, Black & White Film
+- `oUPzsXXY6kM` A close view of a painted carriage panel with large lettering, filled : Abstract & Texture, On Wheels, Shot on Kodak Ultramax 400
+- `QRR7ZPPvR7o` A child leans over the glass top of an arcade coin pusher machine in c: Home & Still Life, Shot on Kodak Vision3 250D
+- `sb6hmsnkYAk` A woman sings into a vintage-style microphone with one arm raised, in : Portraits & People, Festival Season, Black & White Film
+- `snBII0E09V0` A single wavy bracket fungus juts out sideways from a pale birch trunk: Gardens & Flowers, Shot on Kodak Vision3 250D
+- `dmecvSkA7Ek` Bare trees stand in black silhouette on the left of this landscape-for: Countryside & Landscapes, Shot on Kodak Vision3 250D
+- `MGtCiFaPl5I` A tightly packed group of shaggy, horned soft toys fills this close vi: Home & Still Life, Shot on Kodak Vision3 250D
+- `7rYdXIRp2kU` A white sign with an arrow pointing right is fixed to a red brick wall: Signs & Lettering, Facades & Architecture, Shot on Kodak Ultramax 400
+- `ZXf36CdvDjk` A curved, forked tree trunk rises through the frame, one limb ending i: Countryside & Landscapes, Black & White Film
